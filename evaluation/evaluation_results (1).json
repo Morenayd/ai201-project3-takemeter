@@ -1,0 +1,12 @@
+{
+  "baseline_accuracy": 0.6744,
+  "finetuned_accuracy": 0.5814,
+  "improvement": -0.093,
+  "test_set_size": 43,
+  "label_map": {
+    "solid_analysis": 0,
+    "emotional_opinion": 1,
+    "engagement_farming": 2
+  },
+  "model": "distilbert-base-uncased"
+}
